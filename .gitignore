@@ -11,3 +11,4 @@ data/
 .env.*
 !.env.example
 contracts/evm/lib/openzeppelin-contracts/build/
+.dev.vars

@@ -1,0 +1,16 @@
+{
+  "name": "bridgepilot",
+  "main": "cf/worker.ts",
+  "compatibility_date": "2025-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "vars": {
+    "PROVIDER_MODE": "live",
+    "X402_MODE": "facilitator",
+    "X402_PAY_TO": "0x93714D5970f511Ac22f0E5635D3fBF538f717cd4",
+    "X402_NETWORK": "base",
+    "PUBLIC_BASE_URL": "https://bridgepilot.rezamilani81.workers.dev",
+    "TOOL_CREATOR_ADDRESS": "0x93714D5970f511Ac22f0E5635D3fBF538f717cd4",
+    "ERC8004_AGENT_ID": "1143755"
+  }
+}
